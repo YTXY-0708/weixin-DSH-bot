@@ -1,0 +1,34 @@
+# Node.js
+node_modules/
+dist/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# TypeScript
+*.tsbuildinfo
+
+# VS Code
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Env
+.env
+.env.*
+!.env.example
+
+# Local runtime
+config.json
+tools/
+
+# Misc
+*.local
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln

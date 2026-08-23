@@ -1,0 +1,41 @@
+{
+  "commandAliases": {
+    "/work": ["/工作区", "/workspace"],
+    "/open": ["/会话"],
+    "/new": ["/新会话"],
+    "/status": ["/状态"],
+    "/cancel": ["/取消", "取消"],
+    "/shot": ["/截图"],
+    "/send": ["/发文件"],
+    "/model": ["/模型"],
+    "/help": ["/帮助", "帮助"],
+    "/reset": ["/重置", "重置"]
+  },
+  "wechat": {
+    "baseUrl": "https://ilinkai.weixin.qq.com",
+    "cdnBaseUrl": "https://novac2c.cdn.weixin.qq.com/c2c",
+    "botType": "3",
+    "allowedUsers": null
+  },
+  "dsh": {
+    "baseUrl": "http://127.0.0.1:13080",
+    "defaultWorkspace": null,
+    "agentPreset": null,
+    "questionTimeoutSec": 60,
+    "showThoughts": false,
+    "showToolImages": true,
+    "autoSendImagePaths": true,
+    "shotDir": null
+  },
+  "session": {
+    "maxConcurrentUsers": 10,
+    "turnEndMessage": null
+  },
+  "daemon": {
+    "enabled": false
+  },
+  "storage": {
+    "dir": null,
+    "inboxDir": null
+  }
+}

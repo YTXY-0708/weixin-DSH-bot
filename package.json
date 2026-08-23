@@ -1,0 +1,50 @@
+{
+  "name": "weixin-dsh-bridge",
+  "version": "0.1.0",
+  "description": "用微信远程操控 DeepSeek Harness (dsh)：微信下任务 → dsh 在指定工作区执行 → 结果+截图回传微信",
+  "type": "module",
+  "files": [
+    "dist/",
+    "README.md",
+    "package.json"
+  ],
+  "bin": {
+    "wechat-acp-dsh": "./dist/bin/wechat-acp-dsh.js"
+  },
+  "main": "./dist/src/index.js",
+  "types": "./dist/src/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/src/index.js",
+      "types": "./dist/src/index.d.ts"
+    }
+  },
+  "scripts": {
+    "build": "tsc",
+    "prepack": "npm run build",
+    "start": "node dist/bin/wechat-acp-dsh.js",
+    "dev": "tsc --watch",
+    "test": "node --import tsx/esm --test tests/**/*.ts"
+  },
+  "dependencies": {
+    "qrcode-terminal": "^0.12.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@types/qrcode-terminal": "^0.12.2",
+    "tsx": "^4.22.3",
+    "typescript": "^5.5.0"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "license": "MIT",
+  "keywords": [
+    "wechat",
+    "weixin",
+    "dsh",
+    "deepseek-harness",
+    "ai-agent",
+    "bridge"
+  ]
+}
