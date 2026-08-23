@@ -52,13 +52,13 @@ flowchart LR
 
 ## 📸 真实效果
 
-> 待补充：开源后把实测截图放进来（微信聊天往返、提问交互、`/shot` 截图回传、文件卡片、服务日志）。示例：
+端到端实测截图（2026-08-24，备用微信 + Windows 服务模式）：
 
-<!--
-| 微信下任务 | 提问交互 | 截图回传 |
-|---|---|---|
-| <img src="docs/shot-1.png" width="240"/> | <img src="docs/shot-2.png" width="240"/> | <img src="docs/shot-3.png" width="240"/> |
--->
+| 命令操控（`/help`） | 文件收发（`/send`） |
+|---|---|
+| <img src="docs/screenshots/01-help-commands.jpg" width="260"/> | <img src="docs/screenshots/02-send-file.jpg" width="260"/> |
+| **截图回传（`/shot`）** | **状态监控（`/status`）** |
+| <img src="docs/screenshots/03-shot-screenshot.jpg" width="260"/> | <img src="docs/screenshots/04-status.jpg" width="260"/> |
 
 ## 🚀 快速开始
 
