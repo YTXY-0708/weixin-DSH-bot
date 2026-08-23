@@ -6,7 +6,7 @@
 
 微信里下任务 → AI 在指定工作区执行 → 结果、截图、文件自动回传微信。它是「操控台」，不是聊天机器人。
 
-![license](https://img.shields.io/badge/license-MIT-blue)
+![license](https://img.shields.io/badge/license-View--Only-orange)
 ![node](https://img.shields.io/badge/node-%3E%3D20-brightgreen)
 ![typescript](https://img.shields.io/badge/typescript-5.5-blue?logo=typescript)
 ![tests](https://img.shields.io/badge/tests-50%2F50-brightgreen)
@@ -186,4 +186,6 @@ scripts/smoke-*.ts         dsh 侧冒烟测试
 
 ## 📄 License
 
-MIT。本项目 fork 自 [formulahendry/wechat-acp](https://github.com/formulahendry/wechat-acp)（MIT），微信 iLink 客户端代码改编自 @tencent-weixin/openclaw-weixin 与 wechat-acp。无遥测。
+**查看许可（View-Only License）**：本仓库源码公开可见，仅供浏览与学习，**保留所有权利**——未经作者书面许可，禁止复制、修改、分发或用于任何产品/项目。详见 [LICENSE](LICENSE)。
+
+本项目 fork 自 [formulahendry/wechat-acp](https://github.com/formulahendry/wechat-acp)（MIT），微信 iLink 客户端代码改编自 @tencent-weixin/openclaw-weixin 与 wechat-acp；上游部分仍按各自原始许可证（MIT）授权。无遥测。

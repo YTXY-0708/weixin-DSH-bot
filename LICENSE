@@ -1,7 +1,36 @@
+# View-Only License（查看许可）
+
+Copyright (c) 2026 一条小鱼
+
+本仓库源码**公开可见，仅供浏览、学习与研究**。保留所有权利。
+
+## 允许的行为
+
+- 浏览、下载本仓库源码，用于个人学习与研究；
+- 阅读、分析代码。
+
+## 禁止的行为（未经作者事先书面许可）
+
+- 将本仓库代码（整体或部分）用于任何产品、服务、项目，无论商业或非商业用途；
+- 复制、修改、二次开发后发布或分发（含任何形式的转载、镜像）；
+- 将本仓库代码整体或部分嵌入其他项目、仓库或作品；
+- 出售、出租、再许可或以任何形式从中获利。
+
+## 上游代码说明
+
+本项目 fork 自 [formulahendry/wechat-acp](https://github.com/formulahendry/wechat-acp)（MIT License），
+微信 iLink 客户端代码改编自 @tencent-weixin/openclaw-weixin 与 wechat-acp。
+
+fork 自上游及第三方开源项目的代码部分，**仍按各自原始许可证（MIT）授权**；
+本「查看许可」仅适用于本项目作者（一条小鱼）新增与修改的代码部分。
+
+上游 MIT 许可证全文如下（为满足 MIT 协议的保留要求）：
+
+---
+
 MIT License
 
 Copyright (c) 2026 Jun Han
-Copyright (c) 2026 一条小鱼
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
